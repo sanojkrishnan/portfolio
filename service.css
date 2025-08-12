@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0%;
+    font-family: 'poppins', sans-serif ;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: black;
+
+    
+    color: white;
+    
+}
+div{
+    margin:10px 10% 10px 10%;
+    width: 80vw;
+    background-color: #1b1b1bfd;
+    padding:10px 70px 10px 70px;
+    border-radius: 20px;
+    line-height: 30px;
+}
+h1, h2{
+    padding: 20px;
+}
+@media screen and (max-width: 685px){
+    h1{
+        font-size: 16px;
+    }
+    h2{
+        font-size: 14px;
+    }
+    p{
+        font-size: 10px;
+    }
+    ul li{
+        font-size: 10px;
+    }
+    div{
+        padding: 5px 30px 5px 30px;
+        line-height: 20px;
+    }
+}
+    
