@@ -76,11 +76,11 @@ nav ul li i{
     padding-right:5px ;
 }
 .header-text{
-    margin-top: 10%;
-    font-size: 30px;
+    margin-top: 25%;
+    font-size: 40px;
 }
 .header-text h1{
-    font-size: 60px;
+    font-size: 80px;
     margin-top: 20px ;
 
 }
@@ -325,18 +325,18 @@ nav ul li i{
 .copyright i{
     color: #ff4800;
 }
-/*------------resposiveness-------------*/
+/*------------responsiveness-------------*/
 @media screen and (max-width: 685px){
     #header{
         background-image: url(./images/download2.png);
     }
     .header-text{
         margin-top: 100%;
-        font-size: 16px;
+        font-size: 20px;
         margin-top: 400px;
     }
     .header-text h1{
-        font-size:30px ;
+        font-size:45px ;
     }
     nav {
         margin-right: 30px;
